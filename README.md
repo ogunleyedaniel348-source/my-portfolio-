@@ -1,2 +1,2 @@
 # my-portfolio-
-Here is my portfolio, I worked as a Frontend Development.
+Here is my portfolio, I worked as a Frontend Developer.
